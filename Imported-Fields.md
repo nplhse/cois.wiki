@@ -1,15 +1,23 @@
-# Allocations
-Columns marked with green (🟢 ) are imported, columns with yellow (🟨 ) are imported indirect via other criteria and columns with red (🔴 ) are not being imported.
+As it is not possible (or necessary) to map all the fields to the database this page lists all currently imported fields/ columns.
 
-1. 🟨  => "Versorgungsbereich"
-2. 🟨  => "KHS-Versorgungsgebiet"
-3. 🟨  => "Krankenhaus"
-4. 🟨  => "Krankenhaus-Kurzname"
-5. 🔴  => "Datum"
-6. 🔴  => "Uhrzeit"
-7. 🟢  => "Dringlichkeit"
-8. 🟢  => "Datum (Eintreffzeit)"
-9. 🟨  => "Uhrzeit (Eintreffzeit)"
+# Allocations
+| Field | Caption | Status |
+| ----- | ------- | ------ |
+| 1  | Versorgungsbereich | added as relationship (DispatchArea) | 
+| 2  | KHS-Versorgungsgebiet | added as relationship (SupplyArea) | 
+| 3  | Krankenhaus | added as relationship (Hospital) | 
+| 4  | Krankenhaus-Kurzname | not added | 
+| 5  | Datum | not added | 
+| 5  | Uhrzeit| not added | 
+| 6  | Uhrzeit| not added | 
+| 7  | Dringlichkeit| added (as integer) | 
+| 8  | Datum (Eintreffzeit) | added (as DateTime) | 
+| 9  | Uhrzeit (Eintreffzeit)| added (as DateTime) | 
+| 10 | Tag (Eintreffzeit)| indirect | 
+| 10 | Tag (Eintreffzeit)| indirect | 
+| 10 | Tag (Eintreffzeit)| indirect | 
+| 10 | Tag (Eintreffzeit)| indirect | 
+| 10 | Tag (Eintreffzeit)| indirect | 
 10. 🟨  => "Tag (Eintreffzeit)"
 11. 🟨  => "Wochentag (Eintreffzeit)"
 12. 🟨  => "Monat (Eintreffzeit)"
