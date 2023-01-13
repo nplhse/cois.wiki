@@ -14,30 +14,38 @@ As it is not possible (or necessary) to map all the fields to the database this 
 | 8  | Datum (Eintreffzeit) | added (as DateTime) | 
 | 9  | Uhrzeit (Eintreffzeit)| added (as DateTime) | 
 | 10 | Tag (Eintreffzeit)| indirect | 
-| 10 | Tag (Eintreffzeit)| indirect | 
-| 10 | Tag (Eintreffzeit)| indirect | 
-| 10 | Tag (Eintreffzeit)| indirect | 
-| 10 | Tag (Eintreffzeit)| indirect | 
-10. 🟨  => "Tag (Eintreffzeit)"
-11. 🟨  => "Wochentag (Eintreffzeit)"
-12. 🟨  => "Monat (Eintreffzeit)"
-13. 🟨  => "Monatsname (Eintreffzeit)"
-14. 🟨  => "Jahr (Eintreffzeit)"
-15. 🟨  => "Stunde (Eintreffzeit)"
-16. 🟨  => "Minute (Eintreffzeit)"
-17. 🟢  => "Schockraum"
-18. 🟢  => "Herzkatheter"
-19. 🟢  => "Anlass"
-20. 🟢  => "Arbeits-/Wege-/Schulunfall"
-21 🟢  => "Geschlecht"
-22. 🟢  => "Alter"
-23. 🟢  => "Reanimation"
-24. 🟢  => "Beatmet"
-25. 🟢  => "Schock"
-26. 🟢  => b"Ansteckungsfähig"
-27. 🟢  => "Schwanger"
-28. 🟢  => "Arztbegleitet"
-29. 🟢  => "Grund"
+| 11 | Wochentag (Eintreffzeit)| indirect | 
+| 12 | Monat (Eintreffzeit)| indirect | 
+| 13 | Monatsname (Eintreffzeit)| indirect | 
+| 14 | Jahr (Eintreffzeit)| indirect | 
+| 15 | Stunde (Eintreffzeit)| indirect | 
+| 16 | Minute (Eintreffzeit)| indirect | 
+| 17 | Schockraum | added (as boolean) | 
+| 18 | Herzkatheter | added (as boolean) | 
+| 19 | Anlass | added (as linked ValueObject) | 
+| 20 | Arbeits-/Wege-/Schulunfall | added (as boolean) | 
+| 21 | Geschlecht | added (as string) | 
+| 22 | Alter | added (as integer) | 
+| 23 | Reanimation | added (as boolean) | 
+| 24 | Beatmet| added (as boolean) | 
+| 25 | Schock | added (as boolean) | 
+| 26 | Ansteckungsfähig | added (as linked ValueObject) | 
+| 27 | Schwanger | added (as boolean) | 
+| 28 | Arztbegleitet| added (as boolean) | 
+| 29 | Grund | added (as linked ValueObject) | 
+| 30 | ENR | not added | 
+| 31 | KIS-Nr. | not added | 
+| 32 | VAK-Nr. (Leitstelle) | not added | 
+| 33 | VAK-Nr. | not added | 
+| 34 | Transportmittel | added (as linked ValueObject) | 
+| 35 | KFZ-Kennzeichen | not added | 
+| 36 | Funkrufname (Leitstelle) | not added | 
+| 37 | Funkrufname | not added | 
+| 38 | Freitext| not added | 
+| 38 | Freitext| not added | 
+| 38 | Freitext| not added | 
+| 38 | Freitext| not added | 
+| 38 | Freitext| not added | 
 30. 🔴  => "ENR"
 31. 🔴  => "KIS-Nr."
 32. 🔴  => "VAK-Nr. (Leitstelle)"
